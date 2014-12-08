@@ -1,19 +1,19 @@
 # gengine Lua reference
 
 Components:
-  * ComponentPhysic
-  * ComponentMouseable
-  * ComponentAnimatedSprite
-  * ComponentCamera
-  * ComponentSprite
-  * ComponentSpriteBatch
+  * [ComponentPhysic](https://github.com/gogoprog/gengine/wiki/ComponentPhysic)
+  * [ComponentMouseable](https://github.com/gogoprog/gengine/wiki/ComponentMouseable)
+  * [ComponentAnimatedSprite](https://github.com/gogoprog/gengine/wiki/ComponentAnimatedSprite)
+  * [ComponentCamera](https://github.com/gogoprog/gengine/wiki/ComponentCamera)
+  * [ComponentSprite](https://github.com/gogoprog/gengine/wiki/ComponentSprite)
+  * [ComponentSpriteBatch](https://github.com/gogoprog/gengine/wiki/ComponentSpriteBatch)
 
 ***
 
 gengine:
   * [stateMachine](https://github.com/gogoprog/gengine/wiki/gengine.stateMachine)(...)
-  * describeTable(...)
-  * help(...)
+  * [describeTable](https://github.com/gogoprog/gengine/wiki/gengine.describeTable)(...)
+  * [help](https://github.com/gogoprog/gengine/wiki/gengine.help)(...)
   * [gui](https://github.com/gogoprog/gengine/wiki/gengine.gui)
   * [audio](https://github.com/gogoprog/gengine/wiki/gengine.audio)
   * [physics](https://github.com/gogoprog/gengine/wiki/gengine.physics)
