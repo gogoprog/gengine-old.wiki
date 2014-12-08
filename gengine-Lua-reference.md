@@ -11,7 +11,7 @@ Components:
 ***
 
 gengine:
-  * stateMachine(...)
+  * [stateMachine](https://github.com/gogoprog/gengine/wiki/gengine.stateMachine)(...)
   * describeTable(...)
   * help(...)
   * gui
