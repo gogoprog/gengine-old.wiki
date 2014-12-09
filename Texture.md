@@ -1,7 +1,7 @@
 Object returned by 
 
-[gengine.graphics.texture.create]([Texture] https://github.com/gogoprog/gengine/wiki/gengine.graphics.texture.create)
+[gengine.graphics.texture.create](https://github.com/gogoprog/gengine/wiki/gengine.graphics.texture.create)
 
 or
 
-[gengine.graphics.texture.get]([Texture](https://github.com/gogoprog/gengine/wiki/gengine.graphics.texture.get))
+[gengine.graphics.texture.get](https://github.com/gogoprog/gengine/wiki/gengine.graphics.texture.get)
