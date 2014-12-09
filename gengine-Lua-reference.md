@@ -1,5 +1,3 @@
-# gengine Lua reference
-
 Components:
   * [ComponentPhysic](https://github.com/gogoprog/gengine/wiki/ComponentPhysic)
   * [ComponentMouseable](https://github.com/gogoprog/gengine/wiki/ComponentMouseable)
