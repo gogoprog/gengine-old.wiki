@@ -2,25 +2,25 @@ Display a sprite or an atlas item.
 
 ##### Parameters
 
- * layer : Integer
+ * layer : integer
     * Layer level
- * extent : Vector2 
+ * extent : vector2 
    * Sprite extent
- * uvScale : Vector2
+ * uvScale : vector2
    * UV scale (if not using atlas)
- * uvOffset : Vector2
+ * uvOffset : vector2
    * UV offset (if not using atlas)
- * color : Vector4
+ * color : vector4
    * Color multiplier
- * alpha : Integer
+ * alpha : integer
    * Color alpha
- * texture : Texture
+ * texture : [Texture](https://github.com/gogoprog/gengine/wiki/Texture)
    * Texture object (if not using atlas)
- * atlas : Atlas
+ * atlas : [Atlas](https://github.com/gogoprog/gengine/wiki/Atlas)
    * Atlas object (if not using texture)
- * atlasItem : Integer
+ * atlasItem : integer
    * Index in the atlas object (if not using texture)
- * world : Integer
+ * world : integer
    * World index (has to be set before insert)
 
 ##### Functions
