@@ -1,6 +1,6 @@
 ### Function
 
-Create a [Texture](https://github.com/gogoprog/gengine/wiki/Texture) object
+Creates a [Texture](https://github.com/gogoprog/gengine/wiki/Texture) object
 
 ##### Synopsis
 
