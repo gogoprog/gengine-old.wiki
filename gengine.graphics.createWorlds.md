@@ -2,7 +2,7 @@
 
 Create the graphic worlds. A first graphic world always exists by default.
 
-##### Synopsys
+##### Synopsis
 
     gengine.graphics.createWorlds(worldCount)
 
