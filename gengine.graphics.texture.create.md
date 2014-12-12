@@ -8,7 +8,8 @@ Create a [Texture](https://github.com/gogoprog/gengine/wiki/Texture) object
 
 ##### Arguments
 
- * filePath: The texture file path
+ * filePath : string
+    * The texture file path
 
 ##### Returns
 
