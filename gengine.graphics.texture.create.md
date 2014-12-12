@@ -2,7 +2,7 @@
 
 Create a [Texture](https://github.com/gogoprog/gengine/wiki/Texture) object
 
-##### Synopsys
+##### Synopsis
 
     gengine.graphics.texture.create(filePath)
 
