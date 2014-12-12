@@ -2,7 +2,7 @@
 
 Implements a state machine in the given object.
 
-##### Synopsys
+##### Synopsis
 
     gengine.stateMachine(aClass)
 
