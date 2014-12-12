@@ -8,7 +8,8 @@ Create the graphic worlds. A first graphic world always exists by default.
 
 ##### Arguments
 
- * worldCount : The amount of graphic worlds to be created.
+ * worldCount : integer
+      * The amount of graphic worlds to be created.
 
 ##### Returns
 
