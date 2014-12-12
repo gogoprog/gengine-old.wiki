@@ -2,7 +2,7 @@
 
 Add an [Animation](https://github.com/gogoprog/gengine/wiki/Animation) to the current stack of animations.
 
-##### Synopsys
+##### Synopsis
 
     myEntity.myAnimatedSpriteComponent:pushAnimation(myAnimation)
 
