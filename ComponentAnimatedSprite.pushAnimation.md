@@ -1,6 +1,6 @@
 ### Function
 
-Add an [Animation](https://github.com/gogoprog/gengine/wiki/Animation) to the current stack of animations.
+Adds an [Animation](https://github.com/gogoprog/gengine/wiki/Animation) to the current stack of animations.
 
 ##### Synopsis
 
