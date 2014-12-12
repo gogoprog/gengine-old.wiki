@@ -8,7 +8,8 @@ Implements a state machine in the given object.
 
 ##### Arguments
 
- * aClass: The class/object in which a state machine will be implemented.
+ * aClass : Lua table
+     * The class/object in which a state machine will be implemented.
 
 ##### Returns
 
