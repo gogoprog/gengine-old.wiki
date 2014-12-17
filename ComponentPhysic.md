@@ -7,4 +7,8 @@ Adds a box or a circle collider to the entity.
 
 ##### Functions
 
-None
+ * [applyAngularImpulse](https://github.com/gogoprog/gengine/wiki/ComponentSprite.applyAngularImpulse)(...)
+ * [applyForce](https://github.com/gogoprog/gengine/wiki/ComponentSprite.applyForce)(...)
+ * [applyForceToCenter](https://github.com/gogoprog/gengine/wiki/ComponentSprite.applyForceToCenter)(...)
+ * [applyLinearImpulse](https://github.com/gogoprog/gengine/wiki/ComponentSprite.applyLinearImpulse)(...)
+ * [applyTorque](https://github.com/gogoprog/gengine/wiki/ComponentSprite.applyTorque)(...)
