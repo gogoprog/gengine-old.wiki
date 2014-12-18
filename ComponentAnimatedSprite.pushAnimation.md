@@ -4,7 +4,7 @@ Adds an [Animation](https://github.com/gogoprog/gengine/wiki/Animation) to the c
 
 ##### Synopsis
 
-    myEntity.myAnimatedSpriteComponent:pushAnimation(myAnimation)
+    myEntity.myAnimatedSpriteComponent:pushAnimation(animation)
 
 ##### Arguments
 
