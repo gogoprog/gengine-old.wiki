@@ -1,6 +1,6 @@
 ### Function
 
-Unlocks the sprite batch when items have been added.
+Adds an atlas item to the sprite batch.
 
 ##### Synopsis
 
