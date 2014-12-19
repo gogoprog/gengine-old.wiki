@@ -23,10 +23,10 @@ gengine:
 
 ***
 
-Global:
+Globals:
 
-  * vector2
-  * vector4
-  * start(...)
-  * update(...)
-  * stop(...)
+  * [vector2](https://github.com/gogoprog/gengine/wiki/vector2)
+  * [vector4](https://github.com/gogoprog/gengine/wiki/vector4)
+  * [start](https://github.com/gogoprog/gengine/wiki/start)(...)
+  * [update](https://github.com/gogoprog/gengine/wiki/update)(...)
+  * [stop](https://github.com/gogoprog/gengine/wiki/stop)(...)
