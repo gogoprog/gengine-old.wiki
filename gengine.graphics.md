@@ -1,5 +1,7 @@
 ### Table
 
+##### Functions
+
   * [createWorlds](https://github.com/gogoprog/gengine/wiki/gengine.graphics.createWorlds)(...)
   * [setClearColor](https://github.com/gogoprog/gengine/wiki/gengine.graphics.setClearColor)(...)
   * [animation](https://github.com/gogoprog/gengine/wiki/gengine.graphics.animation)

@@ -1,15 +1,17 @@
 ### Function
 
-Create an [Atlas](https://github.com/gogoprog/gengine/wiki/Atlas) object
+Creates an [Atlas](https://github.com/gogoprog/gengine/wiki/Atlas) object.
 
 ##### Synopsis
 
-    gengine.graphics.atlas.create(filePath)
+    gengine.graphics.atlas.create(description)
 
 ##### Arguments
 
-todo
+Name | Type | Description
+---- | ---- | -------------
+description | table | TODO
 
 ##### Returns
 
-An [Atlas](https://github.com/gogoprog/gengine/wiki/Atlas) object
+An [Atlas](https://github.com/gogoprog/gengine/wiki/Atlas) object.

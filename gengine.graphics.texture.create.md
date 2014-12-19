@@ -8,9 +8,10 @@ Creates a [Texture](https://github.com/gogoprog/gengine/wiki/Texture) object
 
 ##### Arguments
 
- * filePath : string
-    * The texture file path
+Name | Type | Description
+---- | ---- | -------------
+filePath | string | The texture file path
 
 ##### Returns
 
-A [Texture](https://github.com/gogoprog/gengine/wiki/Texture) object
+A [Texture](https://github.com/gogoprog/gengine/wiki/Texture) object.
