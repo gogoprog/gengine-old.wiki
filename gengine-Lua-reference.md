@@ -27,6 +27,7 @@ Globals:
 
   * [vector2](https://github.com/gogoprog/gengine/wiki/vector2)
   * [vector4](https://github.com/gogoprog/gengine/wiki/vector4)
+  * [init](https://github.com/gogoprog/gengine/wiki/init)(...)
   * [start](https://github.com/gogoprog/gengine/wiki/start)(...)
   * [update](https://github.com/gogoprog/gengine/wiki/update)(...)
   * [stop](https://github.com/gogoprog/gengine/wiki/stop)(...)
