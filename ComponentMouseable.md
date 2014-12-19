@@ -4,7 +4,7 @@ Adds mouse interactions on the entity.
 
 Name | Type | Description
 ---- | ---- | -------------
-extent | vector2  | Interaction zone extent
+extent | [vector2](https://github.com/gogoprog/gengine/wiki/vector2)  | Interaction zone extent
 world | integer | World index
 
 ##### Functions

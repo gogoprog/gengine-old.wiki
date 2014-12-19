@@ -4,7 +4,7 @@ Adds a graphic camera.
 
 Name | Type | Description
 ---- | ---- | -------------
-extent | vector2  | Camera extent
+extent | [vector2](https://github.com/gogoprog/gengine/wiki/vector2)  | Camera extent
 world | integer | World index
 
 ##### Functions

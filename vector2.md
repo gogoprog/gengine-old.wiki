@@ -1,6 +1,6 @@
 ### Table
 
-A vector2 class.
+A [vector2](https://github.com/gogoprog/gengine/wiki/vector2) class.
 
 ##### Constructor arguments
 
@@ -19,7 +19,7 @@ set | x , y | Creates using x and y or x[1] and x[2] if no y given.
 
 Type | Argument | Returns
 ---- | -------- | -------
- + | vector2 | vector2
- - | vector2 | vector2
- * | float | vector2
- / | float | vector2
+ + | [vector2](https://github.com/gogoprog/gengine/wiki/vector2) | [vector2](https://github.com/gogoprog/gengine/wiki/vector2)
+ - | [vector2](https://github.com/gogoprog/gengine/wiki/vector2) | [vector2](https://github.com/gogoprog/gengine/wiki/vector2)
+ * | float | [vector2](https://github.com/gogoprog/gengine/wiki/vector2)
+ / | float | [vector2](https://github.com/gogoprog/gengine/wiki/vector2)

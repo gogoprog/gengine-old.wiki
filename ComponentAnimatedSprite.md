@@ -5,7 +5,7 @@ Display an animated sprite.
 Name | Type | Description
 ---- | ---- | -------------
 layer | integer | Layer level
-extent | vector2  | Sprite extent
+extent | [vector2](https://github.com/gogoprog/gengine/wiki/vector2)  | Sprite extent
 color | vector4 | Color multiplier
 alpha | integer | Color alpha
 world | integer | World index (has to be set before insert)

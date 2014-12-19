@@ -10,8 +10,8 @@ Applies a linear impulse.
 
 Name | Type | Description
 ---- | ---- | -------------
-impulse | vector2 | The impulse
-point | vector2 | The position on the body
+impulse | [vector2](https://github.com/gogoprog/gengine/wiki/vector2) | The impulse
+point | [vector2](https://github.com/gogoprog/gengine/wiki/vector2) | The position on the body
 
 ##### Returns
 

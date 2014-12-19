@@ -10,8 +10,8 @@ Applies a force.
 
 Name | Type | Description
 ---- | ---- | -------------
-force | vector2 | The force
-point | vector2 | The position on the body
+force | [vector2](https://github.com/gogoprog/gengine/wiki/vector2) | The force
+point | [vector2](https://github.com/gogoprog/gengine/wiki/vector2) | The position on the body
 
 ##### Returns
 

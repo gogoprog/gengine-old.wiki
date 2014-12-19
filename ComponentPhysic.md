@@ -5,7 +5,7 @@ Adds a box or a circle collider to the entity.
 Name | Type | Description
 ---- | ---- | -------------
 type | string | "dynamic", "static" or "kinematic"
-extent | vector2 | Set shape as box using the given extent
+extent | [vector2](https://github.com/gogoprog/gengine/wiki/vector2) | Set shape as box using the given extent
 radius | float | Set shape as circle using the given radius
 density | float | Fixture density
 restitution | float | Fixture restitution
