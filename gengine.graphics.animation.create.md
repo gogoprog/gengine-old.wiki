@@ -4,7 +4,7 @@ Creates an [Animation](https://github.com/gogoprog/gengine/wiki/Animation) objec
 
 ##### Synopsis
 
-    gengine.graphics.texture.create(name, description)
+    animation = gengine.graphics.texture.create(name, description)
 
 ##### Arguments
 
