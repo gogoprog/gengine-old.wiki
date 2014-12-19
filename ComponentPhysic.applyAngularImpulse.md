@@ -8,9 +8,10 @@ Applies an angular impulse.
 
 ##### Arguments
 
- * impulse : float
-     * The angular impulse
+Name | Type | Description
+---- | ---- | -------------
+impulse | float | The angular impulse
 
 ##### Returns
 
-Nothing
+Nothing.

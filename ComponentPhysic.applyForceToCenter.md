@@ -7,9 +7,10 @@ Applies a force to the center of the body
 
 ##### Arguments
 
- * force : vector2
-    * The force
+Name | Type | Description
+---- | ---- | -------------
+force | vector2 | The force
 
 ##### Returns
 
-Nothing
+Nothing.

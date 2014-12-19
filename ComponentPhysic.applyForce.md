@@ -8,11 +8,11 @@ Applies a force.
 
 ##### Arguments
 
- * force : vector2
-    * The force
- * point : vector2
-    * The position on the body
+Name | Type | Description
+---- | ---- | -------------
+force | vector2 | The force
+point | vector2 | The position on the body
 
 ##### Returns
 
-Nothing
+Nothing.

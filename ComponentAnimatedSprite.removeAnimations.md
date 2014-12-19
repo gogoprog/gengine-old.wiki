@@ -1,6 +1,6 @@
 ### Function
 
-Clear the current stack of animations.
+Clears the current stack of animations.
 
 ##### Synopsis
 
@@ -8,8 +8,8 @@ Clear the current stack of animations.
 
 ##### Arguments
 
-None
+None.
 
 ##### Returns
 
-Nothing
+Nothing.

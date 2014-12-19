@@ -8,11 +8,11 @@ Applies a linear impulse.
 
 ##### Arguments
 
- * impulse : vector2
-    * The impulse
- * point : vector2
-    * The position on the body
+Name | Type | Description
+---- | ---- | -------------
+impulse | vector2 | The impulse
+point | vector2 | The position on the body
 
 ##### Returns
 
-Nothing
+Nothing.

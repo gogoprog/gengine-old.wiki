@@ -8,9 +8,10 @@ Adds an [Animation](https://github.com/gogoprog/gengine/wiki/Animation) to the c
 
 ##### Arguments
 
- * animation : [Animation](https://github.com/gogoprog/gengine/wiki/Animation)
-     * The animation to push
+Name | Type | Description
+---- | ---- | -------------
+animation | [Animation](https://github.com/gogoprog/gengine/wiki/Animation) | The animation to push
 
 ##### Returns
 
-Nothing
+Nothing.
