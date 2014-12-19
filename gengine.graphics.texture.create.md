@@ -4,7 +4,7 @@ Creates a [Texture](https://github.com/gogoprog/gengine/wiki/Texture) object
 
 ##### Synopsis
 
-    texture = gengine.graphics.texture.create(filePath)
+    value = gengine.graphics.texture.create(filePath)
 
 ##### Arguments
 
