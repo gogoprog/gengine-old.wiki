@@ -20,3 +20,13 @@ gengine:
   * [graphics](https://github.com/gogoprog/gengine/wiki/gengine.graphics)
   * [application](https://github.com/gogoprog/gengine/wiki/gengine.application)
   * [math](https://github.com/gogoprog/gengine/wiki/gengine.math)
+
+***
+
+Global:
+
+  * vector2
+  * vector4
+  * start(...)
+  * update(...)
+  * stop(...)
