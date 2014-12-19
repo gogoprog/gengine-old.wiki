@@ -11,7 +11,7 @@ Applies a force.
  * force : vector2
     * The force
  * point : vector2
-    * Position on body
+    * The position on the body
 
 ##### Returns
 
