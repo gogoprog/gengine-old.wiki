@@ -3,5 +3,5 @@
 ##### Functions
 
   * [setGravity](https://github.com/gogoprog/gengine/wiki/PhysicWorld.setGravity)(...)
-  * [rayCast](https://github.com/gogoprog/gengine/wiki/PhysicWorld.rayCast(...)
+  * [rayCast](https://github.com/gogoprog/gengine/wiki/PhysicWorld.rayCast)(...)
 
