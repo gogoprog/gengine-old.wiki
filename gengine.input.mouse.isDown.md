@@ -2,7 +2,7 @@
 
 ##### Synopsis
 
-    value = gengine.input.mouse.isDown(button)
+    value = gengine.input.mouse:isDown(button)
 
 ##### Arguments
 

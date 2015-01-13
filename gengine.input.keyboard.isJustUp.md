@@ -2,7 +2,7 @@
 
 ##### Synopsis
 
-    value = gengine.input.keyboard.isJustUp(keycode)
+    value = gengine.input.keyboard:isJustUp(keycode)
 
 ##### Arguments
 

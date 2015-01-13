@@ -2,7 +2,7 @@
 
 ##### Synopsis
 
-    value = gengine.input.keyboard.isJustDown(keycode)
+    value = gengine.input.keyboard:isJustDown(keycode)
 
 ##### Arguments
 
