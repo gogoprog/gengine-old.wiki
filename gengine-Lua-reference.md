@@ -18,7 +18,6 @@ Globals:
 gengine:
 
   * [stateMachine](https://github.com/gogoprog/gengine/wiki/gengine.stateMachine)(...)
-  * [describeTable](https://github.com/gogoprog/gengine/wiki/gengine.describeTable)(...)
   * [help](https://github.com/gogoprog/gengine/wiki/gengine.help)(...)
   * [gui](https://github.com/gogoprog/gengine/wiki/gengine.gui)
   * [audio](https://github.com/gogoprog/gengine/wiki/gengine.audio)
