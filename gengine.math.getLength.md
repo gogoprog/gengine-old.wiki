@@ -4,7 +4,7 @@ Computes and returns length of a 2d vector.
 
 ##### Synopsis
 
-    local length = gengine.math.getDistance(input)
+    local length = gengine.math.getLength(input)
 
 ##### Arguments
 
