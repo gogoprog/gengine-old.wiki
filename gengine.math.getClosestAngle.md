@@ -4,7 +4,7 @@ Returns the closest angle to another.
 
 ##### Synopsis
 
-    local closest_angle = gengine.math.getClosestAngle(angle, another)
+    local closestAngle = gengine.math.getClosestAngle(angle, another)
 
 ##### Arguments
 
