@@ -13,4 +13,11 @@ This will add the gengine commands to your PATH.
     cd gengine/tests
     gengine-run
 
+The following message should appear :
+
+    ----------------
+    Running tests...
+    ----------------
+    Passed: x/x
+    ----------------
 
