@@ -4,15 +4,14 @@ Returns the world position from the given screen position.
 
 ##### Synopsis
 
-    worldX, worldY = myEntity.myCameraComponent:getWorldPosition(x, y)
+    position = myEntity.myCameraComponent:getWorldPosition(input)
 
 ##### Arguments
 
 Name | Type | Description
 ---- | ---- | -------------
-x | float | X screen coordinate
-y | float | Y screen coordinate
+input | [vector2](https://github.com/gogoprog/gengine/wiki/vector2)| Screen coordinates
 
 ##### Returns
 
-worldX, worldY
+Returns a [vector2](https://github.com/gogoprog/gengine/wiki/vector2) containing the world position.
