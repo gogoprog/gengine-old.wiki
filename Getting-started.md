@@ -1,13 +1,16 @@
-# Clone the repository
+## Clone the repository
 
     git clone git@github.com:gogoprog/gengine.git
 
-# Activate the environment
+## Activate the environment
 
-   source gengine/scripts/activate
+    source gengine/scripts/activate
 
-# Run the unit tests
+This will add the gengine commands to your PATH.
 
-   cd gengine/tests
-   gengine-run
+## Run the unit tests
+
+    cd gengine/tests
+    gengine-run
+
 
