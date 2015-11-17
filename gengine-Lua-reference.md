@@ -6,6 +6,7 @@ Globals:
   * [ComponentCamera](https://github.com/gogoprog/gengine/wiki/ComponentCamera)
   * [ComponentSprite](https://github.com/gogoprog/gengine/wiki/ComponentSprite)
   * [ComponentSpriteBatch](https://github.com/gogoprog/gengine/wiki/ComponentSpriteBatch)
+  * [ComponentSpriter](https://github.com/gogoprog/gengine/wiki/ComponentSpriter)
   * [vector2](https://github.com/gogoprog/gengine/wiki/vector2)
   * [vector4](https://github.com/gogoprog/gengine/wiki/vector4)
   * [init](https://github.com/gogoprog/gengine/wiki/init)(...)
