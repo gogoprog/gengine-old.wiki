@@ -10,3 +10,5 @@
   * [animation](https://github.com/gogoprog/gengine/wiki/gengine.graphics.animation)
   * [texture](https://github.com/gogoprog/gengine/wiki/gengine.graphics.texture)
   * [atlas](https://github.com/gogoprog/gengine/wiki/gengine.graphics.atlas)
+  * [spriter](https://github.com/gogoprog/gengine/wiki/gengine.graphics.spriter)
+  * [spine](https://github.com/gogoprog/gengine/wiki/gengine.graphics.spine)
