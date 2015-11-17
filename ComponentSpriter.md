@@ -1,4 +1,4 @@
-Display an animated sprite.
+Display a Spriter animation.
 
 ##### Parameters
 
